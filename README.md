@@ -48,12 +48,12 @@ Total: **5,932** lines of code across **105** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 12 | 5 | 0 | 0 | 30 |
-| last60d | 2026-10-02 | 3 | 20 | 5 | 0 | 0 | 39 |
-| 90d | 2026-09-02 | 4 | 25 | 5 | 0 | 0 | 45 |
-| last180d | 2026-06-04 | 7 | 56 | 5 | 2 | 2 | 98 |
-| 360d | 2025-12-06 | 12 | 112 | 5 | 3 | 3 | 186 |
-| last720d | 2024-12-11 | 27 | 216 | 5 | 15 | 6 | 397 |
+| 30d | 2026-11-02 | 2 | 10 | 5 | 0 | 0 | 30 |
+| last60d | 2026-10-03 | 3 | 20 | 5 | 0 | 0 | 39 |
+| 90d | 2026-09-03 | 4 | 25 | 5 | 0 | 0 | 45 |
+| last180d | 2026-06-05 | 7 | 56 | 5 | 2 | 2 | 98 |
+| 360d | 2025-12-07 | 12 | 112 | 5 | 3 | 3 | 186 |
+| last720d | 2024-12-12 | 27 | 216 | 5 | 15 | 6 | 397 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mcs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:42Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:25:32Z._
