@@ -32,41 +32,41 @@ x install mcs
 
 ## 发布
 
-- **最新版本**: `early-access` (2026-11-21)
-- **最近提交**: 2026-11-21
+- **最新版本**: `v0.11.5` (2026-12-18)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 206 · **Fork**: 31 · **开放 issue**: 71 · **贡献者**: 6
+- **Star**: 206 · **Fork**: 32 · **开放 issue**: 72 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 68 · **已合并 PR**: 441 · **开放 PR**: 11 · **已关闭 issue**: 55 · **开放 issue**: 16 · **提交数**: 919
+- **发布数**: 69 · **已合并 PR**: 451 · **开放 PR**: 2 · **已关闭 issue**: 55 · **开放 issue**: 17 · **提交数**: 931
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 7 | 10 | 0 | 0 | 19 |
-| last60d | 2026-10-19 | 2 | 17 | 10 | 0 | 0 | 31 |
-| 90d | 2026-09-19 | 3 | 21 | 10 | 0 | 0 | 39 |
-| last180d | 2026-06-21 | 7 | 49 | 10 | 2 | 2 | 83 |
-| 360d | 2025-12-23 | 11 | 106 | 10 | 3 | 3 | 165 |
-| last720d | 2024-12-28 | 27 | 216 | 10 | 15 | 6 | 397 |
+| 30d | 2026-11-20 | 3 | 10 | 1 | 0 | 1 | 12 |
+| last60d | 2026-10-21 | 3 | 23 | 1 | 0 | 1 | 42 |
+| 90d | 2026-09-21 | 4 | 31 | 1 | 0 | 1 | 51 |
+| last180d | 2026-06-23 | 7 | 59 | 1 | 1 | 3 | 94 |
+| 360d | 2025-12-25 | 12 | 116 | 1 | 3 | 4 | 177 |
+| last720d | 2024-12-30 | 28 | 226 | 1 | 15 | 7 | 409 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums_sha256.txt](https://github.com/mthmulders/mcs/releases/download/v0.11.4/checksums_sha256.txt) | 554 B | `other` |
-| [mcs-0.11.4-linux-x86_64.tar.gz](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-linux-x86_64.tar.gz) | 15.0 MiB | `native/linux/x64` |
-| [mcs-0.11.4-linux-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-linux-x86_64.zip) | 15.0 MiB | `native/linux/x64` |
-| [mcs-0.11.4-osx-aarch_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-osx-aarch_64.zip) | 15.1 MiB | `native/darwin/x64` |
-| [mcs-0.11.4-osx-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-osx-x86_64.zip) | 14.9 MiB | `native/darwin/x64` |
-| [mcs-0.11.4-windows-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-windows-x86_64.zip) | 15.2 MiB | `native/win/x64` |
-| [mcs-0.11.4-windows-x86_64.zip.sha256](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-windows-x86_64.zip.sha256) | 64 B | `native/win/x64` |
-| [mcs-0.11.4.jar](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4.jar) | 1.3 MiB | `other` |
+| [checksums_sha256.txt](https://github.com/mthmulders/mcs/releases/download/v0.11.5/checksums_sha256.txt) | 554 B | `other` |
+| [mcs-0.11.5-linux-x86_64.tar.gz](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.tar.gz) | 15.0 MiB | `native/linux/x64` |
+| [mcs-0.11.5-linux-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.zip) | 15.0 MiB | `native/linux/x64` |
+| [mcs-0.11.5-osx-aarch_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-aarch_64.zip) | 15.0 MiB | `native/darwin/x64` |
+| [mcs-0.11.5-osx-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-x86_64.zip) | 14.9 MiB | `native/darwin/x64` |
+| [mcs-0.11.5-windows-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip) | 15.2 MiB | `native/win/x64` |
+| [mcs-0.11.5-windows-x86_64.zip.sha256](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip.sha256) | 64 B | `native/win/x64` |
+| [mcs-0.11.5.jar](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5.jar) | 1.3 MiB | `other` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ mcs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:27:31Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T06:05:36Z._

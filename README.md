@@ -32,41 +32,41 @@ Total: **5,932** lines of code across **105** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `early-access` (2026-11-21)
-- **Last commit**: 2026-11-21
+- **Latest**: `v0.11.5` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 206 · **Forks**: 31 · **Open issues**: 71 · **Contributors**: 6
+- **Stars**: 206 · **Forks**: 32 · **Open issues**: 72 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 441 · **Open PRs**: 11 · **Closed issues**: 55 · **Open issues**: 16 · **Commits**: 919
+- **Releases**: 69 · **Merged PRs**: 451 · **Open PRs**: 2 · **Closed issues**: 55 · **Open issues**: 17 · **Commits**: 931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 7 | 10 | 0 | 0 | 19 |
-| last60d | 2026-10-19 | 2 | 17 | 10 | 0 | 0 | 31 |
-| 90d | 2026-09-19 | 3 | 21 | 10 | 0 | 0 | 39 |
-| last180d | 2026-06-21 | 7 | 49 | 10 | 2 | 2 | 83 |
-| 360d | 2025-12-23 | 11 | 106 | 10 | 3 | 3 | 165 |
-| last720d | 2024-12-28 | 27 | 216 | 10 | 15 | 6 | 397 |
+| 30d | 2026-11-20 | 3 | 10 | 1 | 0 | 1 | 12 |
+| last60d | 2026-10-21 | 3 | 23 | 1 | 0 | 1 | 42 |
+| 90d | 2026-09-21 | 4 | 31 | 1 | 0 | 1 | 51 |
+| last180d | 2026-06-23 | 7 | 59 | 1 | 1 | 3 | 94 |
+| 360d | 2025-12-25 | 12 | 116 | 1 | 3 | 4 | 177 |
+| last720d | 2024-12-30 | 28 | 226 | 1 | 15 | 7 | 409 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums_sha256.txt](https://github.com/mthmulders/mcs/releases/download/v0.11.4/checksums_sha256.txt) | 554 B | `other` |
-| [mcs-0.11.4-linux-x86_64.tar.gz](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-linux-x86_64.tar.gz) | 15.0 MiB | `native/linux/x64` |
-| [mcs-0.11.4-linux-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-linux-x86_64.zip) | 15.0 MiB | `native/linux/x64` |
-| [mcs-0.11.4-osx-aarch_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-osx-aarch_64.zip) | 15.1 MiB | `native/darwin/x64` |
-| [mcs-0.11.4-osx-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-osx-x86_64.zip) | 14.9 MiB | `native/darwin/x64` |
-| [mcs-0.11.4-windows-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-windows-x86_64.zip) | 15.2 MiB | `native/win/x64` |
-| [mcs-0.11.4-windows-x86_64.zip.sha256](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-windows-x86_64.zip.sha256) | 64 B | `native/win/x64` |
-| [mcs-0.11.4.jar](https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4.jar) | 1.3 MiB | `other` |
+| [checksums_sha256.txt](https://github.com/mthmulders/mcs/releases/download/v0.11.5/checksums_sha256.txt) | 554 B | `other` |
+| [mcs-0.11.5-linux-x86_64.tar.gz](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.tar.gz) | 15.0 MiB | `native/linux/x64` |
+| [mcs-0.11.5-linux-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.zip) | 15.0 MiB | `native/linux/x64` |
+| [mcs-0.11.5-osx-aarch_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-aarch_64.zip) | 15.0 MiB | `native/darwin/x64` |
+| [mcs-0.11.5-osx-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-x86_64.zip) | 14.9 MiB | `native/darwin/x64` |
+| [mcs-0.11.5-windows-x86_64.zip](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip) | 15.2 MiB | `native/win/x64` |
+| [mcs-0.11.5-windows-x86_64.zip.sha256](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip.sha256) | 64 B | `native/win/x64` |
+| [mcs-0.11.5.jar](https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5.jar) | 1.3 MiB | `other` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for mcs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:30Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:05:36Z._
