@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15732160,
       "digest": "sha256:77ed9b0792dd9cec3d625f6368c09289b6a2ab224130cd2615fabb1559b78a39",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-18T14:26:59Z",
       "updated_at": "2026-12-18T14:27:16Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15732036,
       "digest": "sha256:4cff82a9d51aea6034e89014c0bee4ccd818ae89702c4a0ab5d487b1b1b6ae8a",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-12-18T14:27:16Z",
       "updated_at": "2026-12-18T14:27:29Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-linux-x86_64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 15758704,
       "digest": "sha256:47ce3aada58079a611653d3187e4e12e7b359e6b4097e87378b913cbb2e7a6f0",
-      "download_count": 21,
+      "download_count": 28,
       "created_at": "2026-12-18T14:27:29Z",
       "updated_at": "2026-12-18T14:27:40Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-aarch_64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 15630922,
       "digest": "sha256:d86a5197114a9d69d8c7a9024c108e79e5042e33801aa4a6177ed5ad0ae0bc17",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-18T14:27:41Z",
       "updated_at": "2026-12-18T14:27:50Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-osx-x86_64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15932051,
       "digest": "sha256:f88030ed03b137f9f04a5ee38911f545429eca044faf0f233f652901ff5ed772",
-      "download_count": 19,
+      "download_count": 27,
       "created_at": "2026-12-18T14:27:50Z",
       "updated_at": "2026-12-18T14:28:01Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1316839,
       "digest": "sha256:18ef784ea4e11edf8cdeac9775774038c66299fb231a032dd3d24645cbe0f6c6",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-18T14:28:02Z",
       "updated_at": "2026-12-18T14:28:03Z",
       "browser_download_url": "https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5.jar"
