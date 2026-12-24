@@ -14,11 +14,11 @@ x install mcs
 
 ## Code insight
 
-Total: **5,932** lines of code across **105** files in the top 5 languages.
+Total: **5,955** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 3,678 | 231 | 705 | 87 |
+| Java | 3,701 | 231 | 705 | 87 |
 | Json | 1,165 | 0 | 0 | 14 |
 | Xml | 590 | 7 | 23 | 2 |
 | Sh | 210 | 53 | 32 | 1 |
@@ -33,7 +33,7 @@ Total: **5,932** lines of code across **105** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.5` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-23
 - **Assets in release**: 8
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **5,932** lines of code across **105** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 451 · **Open PRs**: 5 · **Closed issues**: 55 · **Open issues**: 17 · **Commits**: 931
+- **Releases**: 69 · **Merged PRs**: 452 · **Open PRs**: 4 · **Closed issues**: 55 · **Open issues**: 17 · **Commits**: 932
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 8 | 4 | 0 | 1 | 12 |
-| last60d | 2026-10-24 | 3 | 23 | 4 | 0 | 1 | 42 |
-| 90d | 2026-09-24 | 4 | 31 | 4 | 0 | 1 | 51 |
-| last180d | 2026-06-26 | 7 | 58 | 4 | 1 | 3 | 94 |
-| 360d | 2025-12-28 | 12 | 115 | 4 | 3 | 4 | 177 |
-| last720d | 2025-01-02 | 28 | 226 | 4 | 15 | 7 | 409 |
+| 30d | 2026-11-24 | 2 | 8 | 3 | 0 | 1 | 13 |
+| last60d | 2026-10-25 | 3 | 24 | 3 | 0 | 1 | 43 |
+| 90d | 2026-09-25 | 4 | 31 | 3 | 0 | 1 | 52 |
+| last180d | 2026-06-27 | 7 | 59 | 3 | 1 | 3 | 95 |
+| 360d | 2025-12-29 | 12 | 116 | 3 | 3 | 4 | 178 |
+| last720d | 2025-01-03 | 28 | 227 | 3 | 15 | 7 | 410 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mcs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:58:59Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:57:28Z._
